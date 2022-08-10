@@ -10,11 +10,11 @@ Created separate jobs for each stage using freestyle project
   4. Code Coverage Analysis(using cobertura) (cobertura:cobertura)
   5. Packaging (package)
   
-From compile job select build other projects under post deploy actions then select "Code Review" job , the code review job will trigger once the compile job is completed and this is called downstream flow.
+* From compile job select build other projects under post deploy actions then select "Code Review" job , the code review job will trigger once the compile job is completed and this is called downstream flow.
 
-From code Review job, select build after other jobs are built and select "Compile job" and in the post build actions select "Test job", the code review job will trigger once the compile job is completed and Test Job will trigger once the Code Review Job is completed.
+* From code Review job, select build after other jobs are built and select "Compile job" and in the post build actions select "Test job", the code review job will trigger once the compile job is completed and Test Job will trigger once the Code Review Job is completed.
 
-Likewise need to define for all jobs. Once we configure all the jobs then we just need to trigger compile job, automatically all other jobs will trigger in sequence without manual intervention.
+* Likewise need to define for all jobs. Once we configure all the jobs then we just need to trigger compile job, automatically all other jobs will trigger in sequence without manual intervention.
 
 We can view all the job status as below using build pipeline plugin
 
